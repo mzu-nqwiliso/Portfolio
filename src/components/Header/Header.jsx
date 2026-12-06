@@ -80,7 +80,7 @@ export default function Header({ links, buttonText }) {
         text={buttonText}
         onClick={() =>
           window.open(
-            "https://drive.google.com/file/d/1KNekOf2koKYdxgWkK5hfD-puPs7ubaS9/view?usp=sharing",
+            "https://drive.google.com/file/d/18zApp3g8HZXsPOpBPNLYzX67Xaz3Vt9n/view?usp=sharing",
             "_blank",
           )
         }
