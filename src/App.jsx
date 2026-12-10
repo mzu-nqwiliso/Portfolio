@@ -39,9 +39,8 @@ export default function App() {
         openForWork={openForWork}
         Title={
           <>
-            Hi, I’m Muzuvukile, a{" "}
-            <span className="highlight">Full-Stack Developer</span> building
-            scalable apps with thoughtful design.
+          I’m Muzuvukile, a
+            <span className="highlight">Full-Stack Developer.</span> I build the screens people use and the systems that make them work.
           </>
         }
         techStack={techStack}
